@@ -6,9 +6,10 @@
   - [Wichtige Befehle](Einstieg#wichtige-befehle)  
 
 - [🌾 Farming](Farming)  
-  - [Ressourcen abbauen](Farming#ressourcen-abbauen)  
-  - [Verarbeitung](Farming#verarbeitung)  
-  - [Verkauf von Waren](Farming#verkauf-von-waren)  
+  - [🌲 Holzfäller](Farming#holzfaeller)  
+  - [🎣 Angler](Farming#angler)  
+  - [⛏️ Minenarbeiter](Farming#minenarbeiter)  
+  - [📦 Lagerist und Anlagenmechaniker](Farming#lagerist)  
 
 - [💼 Jobs](Jobs)  
   - [Übersicht](Jobs#übersicht)  
