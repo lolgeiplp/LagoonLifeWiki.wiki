@@ -28,7 +28,19 @@ Viel Spaß und Erfolg auf dem Server! 🚀
 
 ## Erste Schritte  
 
-Willkommen auf **Lagoon Life** – dein Einstieg wird ein unvergessliches Erlebnis, das perfekt auf dich abgestimmt ist!  
+### ✅ **1. Server beitreten**  
+- Trete unserem Discord-Server bei: [https://discord.gg/hrsWDTUn](https://discord.gg/hrsWDTUn)  
+- Aktiviere die **One-Click-Whitelist**.  
+- Vereinbare einen Termin für ein kurzes Gespräch mit unserem Team, um dich und deine Pläne kennenzulernen.  
+
+### ✅ **2. FiveM und GTA V installieren**  
+- Lade **FiveM** herunter und installiere es: [[FiveM-Website](https://fivem.net/)](https://fivem.net/)  
+- Stelle sicher, dass dein **GTA V** auf dem neuesten Stand ist, um Verbindungsprobleme zu vermeiden.  
+
+### ✅ **3. Teamspeak mit SaltyChat installieren**  
+- Installiere **Teamspeak 3** und das **SaltyChat-Plugin**.  
+- Aktuelle SaltyChat-Version: **3.1.2**  
+- Anleitung und Download findest du hier: [[SaltyChat Website](https://gaming.v10networks.com/SaltyChat)](https://gaming.v10networks.com/SaltyChat)  
 
 ### 📝 **Kein klassischer Whitelist-Prozess**  
 Bei uns gibt es keine langweilige Standard-Whitelist. Stattdessen laden wir dich zu einem kurzen Gespräch ein, in dem du uns erzählst, wer du IC (In-Character) sein möchtest, welche Ziele du verfolgst und was du auf dem Server erreichen willst.  
