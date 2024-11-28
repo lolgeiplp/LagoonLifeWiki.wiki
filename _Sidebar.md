@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
-
-- [🏠 Einstieg](Home)  
+- [🏠 Startseite](start) 
+- [🏠 Einstieg](Einstieg)  
   - [Willkommen](Einstieg#willkommen)  
   - [Erste Schritte](Einstieg#erste-schritte)  
   - [Wichtige Befehle](Einstieg#wichtige-befehle)  
