@@ -1,5 +1,5 @@
 # Inhaltsverzeichnis
-- [🏠 Startseite](start) 
+- [🏠 Startseite](home) 
 - [🏠 Einstieg](Einstieg)  
   - [Willkommen](Einstieg#willkommen)  
   - [Erste Schritte](Einstieg#erste-schritte)  
