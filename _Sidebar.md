@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
 
 - [🏠 Einstieg](Home)  
-  - [Willkommen](Home#willkommen)  
-  - [Erste Schritte](Home#erste-schritte)  
-  - [Wichtige Befehle](Home#wichtige-befehle)  
+  - [Willkommen](Einstieg#willkommen)  
+  - [Erste Schritte](Einstieg#erste-schritte)  
+  - [Wichtige Befehle](Einstieg#wichtige-befehle)  
 
 - [🌾 Farming](Farming)  
   - [Ressourcen abbauen](Farming#ressourcen-abbauen)  
