@@ -26,8 +26,29 @@ Tauche ein in die Welt von Lagoon Life, entdecke neue Möglichkeiten und knüpfe
 
 Viel Spaß und Erfolg auf dem Server! 🚀
 
-## Erste Schritte
-Lerne, wie du deinen Charakter erstellst, dich bewegst und die Grundfunktionen des Servers nutzt.
+## Erste Schritte  
+
+Willkommen auf **Lagoon Life** – dein Einstieg wird ein unvergessliches Erlebnis, das perfekt auf dich abgestimmt ist!  
+
+### 📝 **Kein klassischer Whitelist-Prozess**  
+Bei uns gibt es keine langweilige Standard-Whitelist. Stattdessen laden wir dich zu einem kurzen Gespräch ein, in dem du uns erzählst, wer du IC (In-Character) sein möchtest, welche Ziele du verfolgst und was du auf dem Server erreichen willst.  
+
+### 🌟 **Einreise als individuelles Event**  
+Deine Einreise ist ein maßgeschneidertes RP-Event, das sich an deinen Vorstellungen orientiert. Basierend auf den Informationen, die du uns gegeben hast, gestalten wir deine Einführung so, dass sie dich motiviert und inspiriert. Dabei werden:  
+- **Deine Fähigkeiten und dein Geschick** im Roleplay getestet.  
+- Die Grundlagen des Servers spannend und spielerisch vermittelt.  
+- Dein Start auf dem Server zu einem Erlebnis, das direkt in deine Geschichte passt.  
+
+### 🚶 **Was du lernst und mitnimmst**  
+Während der Einreise erhältst du alles, was du für einen gelungenen Start brauchst:  
+- Ein Verständnis für die wichtigsten Regeln und Mechaniken.  
+- Unterstützung und Tipps für deinen individuellen Weg.  
+- Erste Kontakte mit Spielern und Teammitgliedern, die dir weiterhelfen.  
+
+### 🤝 **Gemeinsam auf deinem Weg**  
+Wir sind nicht nur dafür da, dir den Einstieg zu erleichtern, sondern auch, um dich langfristig auf deinem Weg zu unterstützen. Ob du ein erfolgreicher Geschäftsmann, ein engagierter Farmer oder etwas ganz anderes sein möchtest – wir motivieren dich und helfen dir, deine Ziele zu erreichen.  
+
+**Zeig uns, wer du IC sein möchtest, und wir machen deinen Traum wahr! Willkommen auf Lagoon Life!** 🌊  
 
 ## Wichtige Befehle
-Eine Übersicht über alle relevanten Befehle, die dir das Leben auf dem Server erleichtern.
+Comming Soon
