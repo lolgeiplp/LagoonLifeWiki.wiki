@@ -7,7 +7,7 @@ Der Beruf des Holzfällers ist ideal für alle, die gerne in der Natur arbeiten.
 - **Aufgaben**:  
   - Fäll Bäume und sammle Holzstämme.  
   - Verarbeite die Stämme zu Brettern oder anderen Materialien.  
-  - Verkaufe das Holz an Händler oder nutze es für den Bau.  
+  - Verkaufe das Holz an Händler. 
 - **Standorte**:  
   - Die Holzfällerlager befinden sich in den Wäldern außerhalb der Stadt.  
 
@@ -29,23 +29,16 @@ Unter Tage findest du wertvolle Rohstoffe und Metalle. Der Job des Minenarbeiter
 - **Standorte**:  
   - Die Minen liegen in abgelegenen Bergregionen.  
 
-### 📦 **Lagerist**  
-Als Lagerist sorgst du dafür, dass Materialien an die richtigen Orte gelangen.  
+### 📦 **Lagerist und Anlagenmechaniker**  
+Du sorgst du dafür, dass Materialien an die richtigen Orte gelangen und du kümmerst dich um die Instandhaltung und den Betrieb von Maschinen und Produktionsanlagen. 
 - **Aufgaben**:  
   - Sortiere und lagere Waren in den Depots.  
   - Belade und entlade Lieferfahrzeuge.  
   - Stelle sicher, dass Bestände korrekt verwaltet werden.  
+  - Repariere defekte Maschinen und Anlagen.  
 - **Standorte**:  
   - Lagerhäuser und Depots in der Stadt und im Industriegebiet.  
-
-### 🔧 **Anlagenmechaniker**  
-Der Anlagenmechaniker kümmert sich um die Instandhaltung und den Betrieb von Maschinen und Produktionsanlagen.  
-- **Aufgaben**:  
-  - Repariere defekte Maschinen und Anlagen.  
-  - Überwache Produktionsprozesse und stelle deren Effizienz sicher.  
-  - Liefere Ersatzteile und Materialien an andere Standorte.  
-- **Standorte**:  
-  - Fabriken, Werkstätten und Produktionsstätten.  
+  - Fabriken, Werkstätten und der Neuen Öl-Insel.  
 
 ---
 
